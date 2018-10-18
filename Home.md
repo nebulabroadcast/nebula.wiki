@@ -18,7 +18,7 @@ Welcome to the nebula wiki!
 
  - Playlist items
  - Live events
- - Using placeholders
+ - [Rundown placeholders](https://github.com/nebulabroadcast/nebula/wiki/Rundown-placeholders)
  - Lead-in and lead-out
 
 ### Playout control
