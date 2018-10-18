@@ -1,0 +1,29 @@
+Welcome to the nebula wiki!
+
+## User guide
+
+### Media asset management
+
+ - Basic concepts
+ - Using browser
+ - Jobs
+
+### Program planning
+
+ - Scheduler window
+ - Event metadata
+ - Using templates
+
+### Rundown
+
+ - Playlist items
+ - Live events
+ - Using placeholders
+ - Lead-in and lead-out
+
+### Playout control
+
+
+## Administration guide
+
+TODO
