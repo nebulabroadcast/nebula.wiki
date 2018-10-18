@@ -1,0 +1,1 @@
+To create placeholder, drag "pin" icon from the rundown toolbar to desired position.
