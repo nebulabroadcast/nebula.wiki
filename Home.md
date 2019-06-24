@@ -26,4 +26,6 @@ Welcome to the nebula wiki!
 
 ## Administration guide
 
-TODO
+ - [User rights](https://github.com/nebulabroadcast/nebula/wiki/Rights)
+ - [Command line tools](https://github.com/nebulabroadcast/nebula/wiki/CLI)
+ - [API](https://github.com/nebulabroadcast/nebula/wiki/API)
